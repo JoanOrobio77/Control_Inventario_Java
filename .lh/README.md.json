@@ -1,0 +1,18 @@
+{
+    "sourceFile": "README.md",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 0,
+            "patches": [
+                {
+                    "date": 1774646429048,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                }
+            ],
+            "date": 1774646429047,
+            "name": "Commit-0",
+            "content": "# Control de Inventario (Java Swing)\n\nAplicación de escritorio desarrollada en Java Swing para gestionar operaciones básicas de inventario y usuarios.\n\n## Tecnologías\n\n- Java (JDK 22+)\n- Java Swing\n- Apache Ant (estructura de proyecto NetBeans)\n- MySQL Connector/J\n\n## Estructura del proyecto\n\n```text\nsrc/\n  Inventario/\n  controlinventario/\n  conexion/\n  img/\n  recursos/\n  org/netbeans/lib/awtextra/\n```\n\n- `controlinventario.ControlInventario` es el punto de entrada principal.\n- `Inventario.PrincipalInventario` contiene la interfaz principal.\n- `conexion.Configuracion` define parámetros de conexión a base de datos.\n\n## Requisitos previos\n\n- Tener instalado Java JDK.\n- Tener VS Code con estas extensiones:\n  - `Extension Pack for Java`\n  - `Debugger for Java`\n- (Opcional) Tener MySQL local si vas a usar conexión a base de datos.\n\n## Configuración de base de datos\n\nArchivo: `src/conexion/Configuracion.java`\n\nValores por defecto:\n\n- Base de datos: `controlinventario`\n- Usuario: `root`\n- Contraseña: vacía\n- URL: `jdbc:mysql://localhost/controlinventario`\n\nSi usas otro usuario, puerto o contraseña, actualiza esos valores en ese archivo.\n\n## Ejecutar en VS Code\n\n1. Abre la carpeta del proyecto en VS Code.\n2. Espera a que Java termine de indexar.\n3. Ve a **Run and Debug**.\n4. Selecciona la configuración: `Ejecutar ControlInventario`.\n5. Presiona `F5`.\n\n> El proyecto ya incluye `.vscode/settings.json` y `.vscode/launch.json` para facilitar la ejecución.\n\n## Ejecutar por terminal (Windows)\n\nCompilar:\n\n```powershell\nNew-Item -ItemType Directory -Path out -Force | Out-Null\n$srcFiles = Get-ChildItem -Path src -Recurse -Filter *.java | ForEach-Object { $_.FullName }\njavac -encoding UTF-8 -d out $srcFiles\n```\n\nEjecutar:\n\n```powershell\njava -cp \"out;src\" controlinventario.ControlInventario\n```\n\n## Notas\n\n- Este proyecto incluye implementación local de `AbsoluteLayout` para funcionar fuera de NetBeans.\n- Las imágenes de la interfaz se cargan desde `src/img`.\n\n## Autor\n\nProyecto académico de inventario en Java Swing.\n"
+        }
+    ]
+}
